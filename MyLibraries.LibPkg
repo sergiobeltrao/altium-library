@@ -152,7 +152,7 @@ GenerateClassCluster=0
 DocumentUniqueId=UIEWGAMD
 
 [Document7]
-DocumentPath=Capacitors-PTH-Ceramic.SchLib
+DocumentPath=Capacitors-PTH.SchLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
@@ -169,7 +169,7 @@ GenerateClassCluster=0
 DocumentUniqueId=NMGOYGBN
 
 [Document8]
-DocumentPath=Capacitors-PTH-Ceramic.PcbLib
+DocumentPath=Capacitors-PTH.PcbLib
 AnnotationEnabled=1
 AnnotateStartValue=1
 AnnotationIndexControlEnabled=0
